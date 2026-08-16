@@ -22,9 +22,9 @@ plutil -lint Support/Info.plist
 ```
 
 Changes to gesture recognition should include unit tests for the detector and a
-brief note about manual testing on real trackpad hardware. CI cannot exercise
-the private multitouch framework because hosted runners do not expose a
-trackpad.
+brief note about manual testing on real trackpad hardware. Automated test
+environments generally cannot exercise the private multitouch framework because
+they do not expose a trackpad.
 
 ## Pull requests
 
