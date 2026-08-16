@@ -1,0 +1,8 @@
+.build/
+build/
+.swiftpm/
+.DS_Store
+*.key
+*.p12
+*.keychain
+*.keychain-db
