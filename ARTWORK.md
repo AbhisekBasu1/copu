@@ -37,3 +37,54 @@ The master was created with OpenAI's built-in image-generation tool on
 >
 > **Avoid:** generic copy/paste glyphs, checkmarks, document text lines, neon
 > glow, excessive gradients, glossy 2000s styling, photorealism.
+
+## README banner
+
+`Support/READMEBanner.png` is the 1881×836 hero image displayed at the top of
+the README. It was created with OpenAI's built-in image-generation tool on
+2026-08-19. `Support/AppIcon.png` was supplied only as a style and color
+reference; no third-party reference images were used. Final prompt:
+
+> **Use case:** stylized-concept
+>
+> **Asset type:** ultrawide GitHub README hero banner, approximately 3:1
+> landscape
+>
+> **Primary request:** create a completely new banner for Copu that communicates
+> “three-finger trackpad tap summons saved text snippets instantly.”
+>
+> **Input images:** Image 1 is a style and color reference only. Preserve its
+> premium indigo/violet/coral visual language, soft satin materials, and polished
+> macOS feel; do not paste, stretch, or simply recreate the square icon.
+>
+> **Scene/backdrop:** deep indigo-to-midnight gradient with restrained flowing
+> violet layers and generous clean breathing room.
+>
+> **Subject:** exactly three small glowing fingertip marks making contact with a
+> sleek abstract trackpad plane; their motion flows into two or three compact
+> floating snippet cards that appear instantly above the surface. The cards
+> should suggest short saved text through simple abstract bars, not readable
+> writing.
+>
+> **Style/medium:** original premium 3D illustration, crisp geometric forms,
+> satin surfaces, subtle translucent glass, soft dimensional depth.
+>
+> **Composition/framing:** very wide horizontal composition with the complete
+> motif centered and balanced, strong silhouette, generous safe margins on every
+> side, still clear when displayed around 1200×400.
+>
+> **Lighting/mood:** focused studio glow, calm and fast, refined rather than
+> flashy.
+>
+> **Color palette:** deep indigo, vivid violet, soft periwinkle highlights,
+> restrained warm coral and peach accents matching Image 1.
+>
+> **Materials/textures:** smooth satin, subtle glass, very light fine grain.
+>
+> **Constraints:** no text, no letters, no title, no logos, no watermark, no
+> Apple logo, no SF Symbols, no full hand, no device mockup, no UI chrome;
+> exactly three fingertip marks; original artwork only.
+>
+> **Avoid:** generic clipboard or copy/paste glyphs, dense details, tiny fake
+> text, excessive neon, cyberpunk styling, hard black voids, cropped objects,
+> square-icon framing.

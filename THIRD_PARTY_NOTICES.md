@@ -22,6 +22,9 @@ document or support this private framework, and it may change without notice.
 ## Artwork
 
 `Support/AppIcon.png` was generated specifically for Copu with OpenAI image
-generation tooling on 2026-08-16, without a reference image. It does not use an
-Apple SF Symbol or third-party artwork. The icon is distributed under the same
-MIT License as the rest of this repository.
+generation tooling on 2026-08-16, without a reference image.
+`Support/READMEBanner.png` was generated with the same tooling on 2026-08-19,
+using the app icon only as a style and color reference. Neither asset uses an
+Apple SF Symbol or third-party artwork. Both are distributed under the same MIT
+License as the rest of this repository. See `ARTWORK.md` for the prompts and
+provenance details.

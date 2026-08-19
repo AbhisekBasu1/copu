@@ -1,3 +1,5 @@
+![Copu banner: three fingertip gestures summon saved text snippets above a trackpad](Support/READMEBanner.png)
+
 # Copu
 
 Tap the trackpad with **three fingers** — anywhere, in any app — and a small panel
